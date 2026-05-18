@@ -1,3 +1,7 @@
+# Linki
+- Ankieta: https://docs.google.com/forms/d/1804W6jlNG6yH69tT4J9S0Akqw0yag8lEYpNL3MCyNOA/viewform
+- Doc roboczy: https://docs.google.com/document/d/15CTL4p_sGvqkFoF27R9AmvbqK5QMdJYvGSgl-UpRwKE/edit?usp=sharing
+
 # Przygotowanie środowiska do warsztatów
 
 ## Wymagania

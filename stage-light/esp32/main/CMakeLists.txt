@@ -1,0 +1,15 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "platform.c"
+        "../../common/src/app.c"
+        "../../common/src/worker.c"
+        "../../common/src/command_parser.c"
+        "../../common/src/sequence.c"
+    INCLUDE_DIRS
+        "../../common/include"
+    REQUIRES
+        esp_driver_usb_serial_jtag
+        esp_timer
+        vfs
+)
